@@ -23,7 +23,7 @@ desktop_app.set_process_appid('runviewer')
 from runviewer import runviewer_dir
 from labscript_utils.splash import Splash
 from labscript_utils.qtwidgets.application import setup_application
-splash = Splash(os.path.join(runviewer_dir, 'runviewer.svg'))
+splash = Splash(os.path.join(runviewer_dir, 'runviewer.ico'))
 splash.show()
 
 splash.update_text('importing standard library modules')
